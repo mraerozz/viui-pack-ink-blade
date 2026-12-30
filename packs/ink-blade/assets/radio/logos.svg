@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <symbol id="default" viewBox="0 0 32 32">
+    <path fill="#fff" fill-rule="evenodd" d="M29 9Q22 1 13 5 1 10 6 22q6 10 17 4 8-6 2-15l6 5Q31 30 15 31 0 29 1 15 4 1 18 1q8 0 11 8z"/>
+    <path fill="#fff" fill-rule="evenodd" d="M9 16a7 7 0 1 0 14 0 7 7 0 1 0-14 0zm5 0a2 2 0 1 0 4 0 2 2 0 1 0-4 0z"/>
+  </symbol>
+  <symbol id="st_53504f54" viewBox="0 0 32 32">
+    <path fill="#fff" d="M10 8 29 2l-3 18c-1 7-12 8-10 1q1-4 7-4l1-7-11 4-1 10C10 32-1 31 2 24q1-4 7-4z"/>
+  </symbol>
+  <symbol id="off" viewBox="0 0 32 32">
+    <path fill="#fff" d="M2 4 5 2l25 25-2 3zM4 13l4-1 9 10-1 6-8-7-5 1zM12 6l6-3-1 9zm10 1q7 4 4 13l-3-3q1-5-3-7z"/>
+  </symbol>
+</svg>
