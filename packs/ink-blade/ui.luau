@@ -1548,6 +1548,10 @@ end
 
 local save_view = { list = 0, page = 0, confirm = nil }
 
+function on_saveload_has_confirm()
+    return save_view.confirm ~= nil
+end
+
 function on_saveload_dismiss_confirm()
     if not save_view.confirm then return false end
     save_view.confirm = nil
@@ -1686,10 +1690,10 @@ function on_render_saveload(ctx)
 
     d.font_text("sans", L.list_x, L.legend_y + 4 * s, string.format("%d / %d", page.selected_index or 0, page.slot_count or 0), 21 * s, INK_MUTED, 0)
     local act_label = selected and selected.action == "overwrite" and "OVERWRITE" or (page.mode == "load" and "LOAD" or "SAVE")
-    local can_primary = page.ready and selected and selected.can_action and not save_view.confirm
-    local can_delete = page.ready and selected and selected.can_delete and not save_view.confirm
+    local can_primary = page.ready and selected ~= nil and selected.can_action and not save_view.confirm
+    local can_delete = page.ready and selected ~= nil and selected.can_delete and not save_view.confirm
     draw_legend_items(d, p, L, {
-        { label = "Delete", width = 112, enabled = can_delete, on_click = function() save_view.confirm = { kind = "delete", slot = slot, title = selected.title } end },
+        { label = "Delete", width = 112, enabled = can_delete, on_click = function() viui.actions.saveload_delete(slot) end },
         { label = act_label, width = 136, primary = true, enabled = can_primary, on_click = function()
             if selected.action == "save" then
                 viui.actions.saveload_confirm(slot)
@@ -1709,17 +1713,13 @@ function on_render_saveload(ctx)
         local cx, cy = (L.sw - cw) * 0.5, (L.sh - ch) * 0.5
         d.rect(cx, cy, cw, ch, with_alpha(INK_DARK, 0.96), 3 * s)
         d.outline(cx, cy, cw, ch, INK_VERMILION, 3 * s, 1.0)
-        local ctitle = cf.kind == "delete" and "DELETE SAVE?" or (cf.kind == "overwrite" and "OVERWRITE SAVE?" or "LOAD SAVE?")
+        local ctitle = cf.kind == "overwrite" and "OVERWRITE SAVE?" or "LOAD SAVE?"
         draw_diamond(d, cx + 38 * s, cy + 54 * s, 10 * s, INK_VERMILION)
         d.font_text("serif", cx + 62 * s, cy + 32 * s, ctitle, 34 * s, INK_TEXT, 0)
         draw_hrule(d, cx + 28 * s, cy + 88 * s, cw - 56 * s)
         d.font_text("sans", cx + 34 * s, cy + 112 * s, fit_line(d, "sans", cf.title or "", 23 * s, cw - 68 * s), 23 * s, INK_MUTED, 0)
         if draw_pill_btn(d, p, cx + 64 * s, cy + ch - 78 * s, 210 * s, 48 * s, "CONFIRM", s, true, true) then
-            if cf.kind == "delete" then
-                viui.actions.saveload_delete(cf.slot)
-            else
-                viui.actions.saveload_confirm(cf.slot)
-            end
+            viui.actions.saveload_confirm(cf.slot)
             save_view.confirm = nil
         end
         if draw_pill_btn(d, p, cx + cw - 274 * s, cy + ch - 78 * s, 210 * s, 48 * s, "CANCEL", s, true, false) then
