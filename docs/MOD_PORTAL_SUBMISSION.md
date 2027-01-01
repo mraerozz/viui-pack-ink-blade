@@ -1,4 +1,4 @@
-# VIUI Pack — Ink & Blade · Community Mod Portal Submission (v0.3.0)
+# VIUI Pack — Ink & Blade · Community Mod Portal Submission (v0.4.0)
 
 ## 1. Mod title (in English)
 
@@ -17,7 +17,11 @@ UI / HUD / Interface
 ```text
 VIUI Pack — Ink & Blade is a standalone Luau UI addon pack for VIUI that replaces Pause, Game, Settings, PengVIn Options, Help, Save/Load, Alert, and Photo Studio with dark ink-wash and torn-paper menus.
 
-Requires VIUI (https://github.com/mraerozz/viui) to be installed and enabled first.
+Requires VIUI v0.4.0 (https://github.com/mraerozz/viui) to be installed and enabled first.
+
+WHAT'S NEW IN v0.4.0
+• Save/Load Delete Modal Fix (1072c97): Removed the duplicate in-pack delete confirmation dialog so clicking Delete opens strictly one host DELETE SAVE modal, and guarded against nil selection.
+• VIUI v0.4.0 Compatibility: Verified cleanly against the refactored viui-core / HostBackend architecture (last_error = null, pending_canvases = 0 drain, and clean live pack switching).
 
 FEATURES
 • Torn-paper brush rows, crimson seal accents, and crisp parchment/bone typography.
@@ -34,8 +38,8 @@ Check dependency / note: Requires VIUI (`https://github.com/mraerozz/viui`).
 ## 6. Installation instructions
 
 ```text
-1. Install and enable VIUI first (~/.local/share/PengVIn/mods/viui/).
-2. Open viui-pack-ink-blade-v0.3.0-linux-x86_64.zip and extract the inner viui-pack-ink-blade/ folder into ~/.local/share/PengVIn/mods/.
+1. Install and enable VIUI v0.4.0 first (~/.local/share/PengVIn/mods/viui/).
+2. Open viui-pack-ink-blade-v0.4.0-linux-x86_64.zip and extract the inner viui-pack-ink-blade/ folder into ~/.local/share/PengVIn/mods/.
 3. Confirm viui-pack-ink-blade/mod.toml contains enabled = true beside libviui_pack_ink_blade.so.
 4. Launch the game and select Ink & Blade (ink-blade) from VIUI's Pause Command Center or mod.viui.pack ink-blade.
 ```
@@ -48,11 +52,11 @@ Check dependency / note: Requires VIUI (`https://github.com/mraerozz/viui`).
 
 ## 8. Version (optional)
 
-0.3.0
+0.4.0
 
 ## 9. Your mod
 
-Upload `dist/viui-pack-ink-blade-v0.3.0-linux-x86_64.zip`.
+Upload `dist/viui-pack-ink-blade-v0.4.0-linux-x86_64.zip`.
 
 ## 10. GitHub repository
 
