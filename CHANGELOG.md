@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.4.0
+
+- **Save/Load Delete Modal Fix (`1072c97`):** Removed the duplicate in-pack delete confirmation dialog so clicking Delete opens strictly one host `DELETE SAVE` modal, and guarded against `nil` selection when pressing Delete or clicking actions.
+- **VIUI `v0.4.0` Compatibility:** Verified cleanly against the refactored `viui-core` / `HostBackend` architecture (`last_error = null`, `pending_canvases = 0` drain, and clean live pack switching).
+
 ## v0.3.0
 
 - First standalone release of **VIUI Pack — Ink & Blade** (`requires = ["viui"]`).

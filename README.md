@@ -1,6 +1,6 @@
 # VIUI Pack — Ink & Blade
 
-[![Version](https://img.shields.io/badge/version-0.3.0-9e2a2b?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.4.0-9e2a2b?style=flat-square)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-dcd9d0?style=flat-square)](LICENSE)
 [![Requires](https://img.shields.io/badge/requires-VIUI-2c2b28?style=flat-square)](https://github.com/mraerozz/viui)
 
@@ -23,8 +23,8 @@ Keeps VIUI's built-in weapon/item wheel and radio interface while completely tra
 ## Install
 
 1. Install and enable [**VIUI**](https://github.com/mraerozz/viui/releases) first (`~/.local/share/PengVIn/mods/viui/`).
-2. Download `viui-pack-ink-blade-v0.3.0-linux-x86_64.zip` and its `.sha256` from [Releases](https://github.com/mraerozz/viui-pack-ink-blade/releases/tag/v0.3.0).
-3. Run `sha256sum -c viui-pack-ink-blade-v0.3.0-linux-x86_64.zip.sha256`.
+2. Download `viui-pack-ink-blade-v0.4.0-linux-x86_64.zip` and its `.sha256` from [Releases](https://github.com/mraerozz/viui-pack-ink-blade/releases/tag/v0.4.0).
+3. Run `sha256sum -c viui-pack-ink-blade-v0.4.0-linux-x86_64.zip.sha256`.
 4. Extract `viui-pack-ink-blade/` into `~/.local/share/PengVIn/mods/` and confirm `enabled = true` in `viui-pack-ink-blade/mod.toml`.
 5. In-game, select **Ink & Blade** (`ink-blade`) from VIUI's Pause Command Center, PengVIn Mod Options, or `mod.viui.pack ink-blade`.
 
