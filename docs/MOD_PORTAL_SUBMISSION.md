@@ -15,6 +15,8 @@ UI / HUD / Interface
 ## 4. Mod description
 
 ```text
+PLATFORM NOTICE: LINUX x86_64 ONLY (PengVIn native .so). There is currently no Windows build — this addon pack requires Linux x86_64 with PengVIn and VIUI v0.4.0 installed first.
+
 VIUI Pack — Ink & Blade is a standalone Luau UI addon pack for VIUI that replaces Pause, Game, Settings, PengVIn Options, Help, Save/Load, Alert, and Photo Studio with dark ink-wash and torn-paper menus.
 
 Requires VIUI v0.4.0 (https://github.com/mraerozz/viui) to be installed and enabled first.
@@ -38,7 +40,7 @@ Check dependency / note: Requires VIUI (`https://github.com/mraerozz/viui`).
 ## 6. Installation instructions
 
 ```text
-1. Install and enable VIUI v0.4.0 first (~/.local/share/PengVIn/mods/viui/).
+1. Linux x86_64 only (PengVIn) — no Windows build is available. Install and enable VIUI v0.4.0 first (~/.local/share/PengVIn/mods/viui/).
 2. Open viui-pack-ink-blade-v0.4.0-linux-x86_64.zip and extract the inner viui-pack-ink-blade/ folder into ~/.local/share/PengVIn/mods/.
 3. Confirm viui-pack-ink-blade/mod.toml contains enabled = true beside libviui_pack_ink_blade.so.
 4. Launch the game and select Ink & Blade (ink-blade) from VIUI's Pause Command Center or mod.viui.pack ink-blade.
